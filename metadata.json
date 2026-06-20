@@ -1,0 +1,6 @@
+{
+  "name": "رزنامة الترفيه العائلي",
+  "description": "أداة بسيطة وأنيقة لإضافة فعاليات الترفيه العائلية بالوقت والتاريخ والمكان وتصدير الرزنامة كصورة جميلة وجذابة لمشاركتها مع العائلة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
